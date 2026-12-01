@@ -34,7 +34,7 @@ I enjoy building practical AI systems, developing ML pipelines, working with tra
 
 ### 📫 Connect With Me
 
-- **GitHub:** [@kunal-rane-aiml](https://github.com/kunal-rane-5)
+- **GitHub:** [@kunal-rane-5](https://github.com/kunal-rane-5)
 
 ---
 
